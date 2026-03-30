@@ -17,6 +17,9 @@
 /.next/
 /out/
 
+# uploads (vacas: public/uploads/cows/{ranchId}/{cowId}/, ganaderos: uploads/users/…)
+/public/uploads/
+
 # production
 /build
 

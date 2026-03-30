@@ -1,0 +1,12 @@
+---
+description: Vacapp — UI por componentes reutilizables y navegación móvil
+globs: "**/*.tsx"
+alwaysApply: true
+---
+
+# Vacapp — Componentes y UI
+
+- Priorizar **componentes pequeños y reutilizables** (layouts, navegación, formularios, tarjetas). Evitar duplicar markup de cabeceras, pies o patrones de lista en cada página.
+- **Navegación en móvil**: usar **menú hamburguesa** (`md:hidden` para el botón; bloque desplegable o panel; `aria-expanded`, `aria-controls`, texto en `.sr-only`).
+- Estilos y tokens: seguir Tailwind ya usado en el proyecto (piedra/verde, `min-h-11` en zonas táctiles).
+- Nuevas pantallas: extraer primero las piezas compartidas a `components/` (por dominio o `components/layout/`).
